@@ -47,7 +47,10 @@ one appears.
    smallest change that works. Fix the case that happened, not every case
    that could. If you are on the default branch, create a branch first.
 2. **Prove it.** Get proof for every change you made. See "Proof".
-3. **Get feedback.** Use the `sol-loop` skill to verify changes.
+3. **Get feedback.** Use one review workflow. When Council is requested
+   or already reviewing this change, use `council` for the review and any
+   follow-up checks. Reuse its verdict for the same revision. Skip `sol-loop`
+   even if a Council member is unavailable. Otherwise use `sol-loop`.
 4. **File the PR** with the `file-pr` skill. Rebase onto the latest default
    branch first. Include a brief Verification note showing how you proved the
    change (`Tests kept: none` is fine when no permanent test cleared the bar).
